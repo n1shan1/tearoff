@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+/data/
+/android/
+/ios/
+expo-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.env*
+!.env.example
+/test-results/
+/playwright-report/
+.vercel
+*.apk

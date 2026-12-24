@@ -1,0 +1,6 @@
+.page { width: 100%; max-width: 980px; margin: 0 auto; padding: 24px 16px 60px; box-sizing: border-box; color: #141b56; font: 500 18px/1.5 "Sofia Sans", sans-serif; }
+.none { background: #fff; padding: 28px; }
+.none h1 { font: 800 44px/1 "Sofia Sans Extra Condensed", sans-serif; margin: 0 0 12px; }
+.none p { margin: 0; }
+.none a { color: inherit; }
+.reset button { min-height: 48px; border: 0; background: none; padding: 0; color: inherit; font: 800 17px/1 "Sofia Sans", sans-serif; text-decoration: underline; cursor: pointer; }

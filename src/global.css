@@ -1,0 +1,9 @@
+@font-face { font-family: "Sofia Sans"; src: url("/fonts/sofia-sans.woff2") format("woff2"); font-weight: 1 1000; font-display: swap; }
+@font-face { font-family: "Sofia Sans Extra Condensed"; src: url("/fonts/sofia-sans-extra-condensed.woff2") format("woff2"); font-weight: 1 1000; font-display: swap; }
+
+html { background: #c7ced3; scroll-behavior: smooth; }
+body { margin: 0; }
+#root { display: flex; flex-direction: column; min-height: 100dvh; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+*:focus { outline: none; }
+*:focus-visible { outline: 3px solid #141b56; outline-offset: 3px; }

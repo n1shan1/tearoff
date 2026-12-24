@@ -1,0 +1,15 @@
+.trip { display: grid; grid-template-columns: minmax(240px, 340px) 1fr; gap: 40px 64px; align-items: start; }
+.cases { display: grid; }
+.cases button { min-height: 60px; padding: 10px 0; border: 0; border-top: 2px solid #aab4ba; background: none; color: #141b56; font: 800 30px/1.05 "Sofia Sans Extra Condensed", sans-serif; text-align: left; cursor: pointer; }
+.cases button:last-child { border-bottom: 2px solid #aab4ba; }
+.cases button[aria-pressed="true"] { background: #141b56; color: #fff; padding-inline: 16px; }
+.stage { display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; font: 800 30px/1 "Sofia Sans Extra Condensed", sans-serif; }
+.line { position: relative; height: 132px; background: linear-gradient(#141b56, #141b56) center / 100% 3px no-repeat; overflow: hidden; }
+.paper { position: absolute; left: 0; width: 92px; height: 60px; display: grid; place-items: center; font: 700 24px/1 "Sofia Sans Extra Condensed", sans-serif; letter-spacing: 0.03em; color: #141b56; opacity: 0; }
+.paper[data-who="copy"] { top: 6px; color: #c0142f; }
+.paper[data-who="answer"] { bottom: 6px; }
+.says { max-width: 58ch; min-height: 150px; padding-top: 18px; font-size: 21px; line-height: 1.45; }
+.says p { margin: 0 0 8px; }
+@media (hover: hover) and (pointer: fine) { .cases button[aria-pressed="false"]:hover { text-decoration: underline; } }
+@media (max-width: 800px) { .trip { grid-template-columns: 1fr; } .says { min-height: 210px; font-size: 19px; } }
+@media (max-width: 480px) { .stage { gap: 10px; font-size: 24px; } .paper { width: 74px; font-size: 21px; } }
