@@ -33,7 +33,7 @@ export function Trip() {
       }
     };
     parts.answer.style.background = now.end === "pink" ? "#ffa9ba" : "#ffffff"; parts.copy.style.background = "#ffe04a";
-    const watch = new IntersectionObserver(([seen]) => { if (seen.isIntersecting) { watch.disconnect(); run().catch(() => {}); } }, { threshold: 0.5 });
+    const watch = new IntersectionObserver((changes) => { if (changes.some((one) => one.isIntersecting)) { watch.disconnect(); run().catch(() => {}); } }, { threshold: 0.5 });
     watch.observe(line.current!);
     return () => { watch.disconnect(); stop.abort(); };
   }, [now, turn]);
